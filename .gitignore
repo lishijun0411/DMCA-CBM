@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.env
+*.env
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+
+# Data, checkpoints, and generated outputs
+data/
+dataset/
+datasets/
+outputs/
+logs/
+log/
+runs/
+checkpoint/
+checkpoints/
+debug/
+ai_results/
+concepts/
+concept_banks/
+
+# README assets
+!assets/
+!assets/intro.png
+
+# Model weights and generated arrays
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.p
+*.pkl
+
+# Paper/private artifacts
+DMCA_Article_Project/
+*.tex
+*.bib
+*.pdf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

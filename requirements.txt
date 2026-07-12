@@ -1,0 +1,7 @@
+numpy
+Pillow
+scikit-learn
+timm
+torch
+torchvision
+git+https://github.com/openai/CLIP.git
