@@ -6,6 +6,8 @@ This repository contains the public implementation of **Dynamic Multi-round Conc
 
 Concept Bottleneck Models ground predictions in human-interpretable concepts, but existing VLM-based CBMs usually rely on static one-shot activation. DMCA introduces an iterative "Ask-Respond-Update" process that queries hierarchical visual evidence and refines concept representations with semantic anchoring. Experiments on natural and medical benchmarks show improvements in classification performance and visual faithfulness.
 
+Code is available at https://github.com/lishijun0411/DMCA-CBM.
+
 <p align="center">
   <img src="./assets/intro.png" alt="DMCA overview" width="100%">
 </p>
